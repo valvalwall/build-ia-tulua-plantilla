@@ -149,9 +149,16 @@ Basándote estrictamente en el siguiente resumen de proyecto: Resumen de mi proy
 - Una sola pregunta del jurado a la vez; tras cada respuesta, una nota de 1 a 5, cómo mejorarla y la siguiente pregunta.
 - Después de 5 preguntas, un resumen de fortalezas y temas por repasar.
 ## Capturas
-![Pantalla inicial con los datos de ejemplo](capturas/inicio.png)
+## Capturas
+![Captura 1 de la app](capturas/Captura%20de%20pantalla%202026-12-04%20170940.png)
 
-![Puntos débiles y pitch generados](capturas/resultado.png)
+![Captura 2 de la app](capturas/Captura%20de%20pantalla%202026-12-04%20170956.png)
+
+![Captura 3 de la app](capturas/Captura%20de%20pantalla%202026-12-04%20171009.png)
+
+![Captura 4 de la app](capturas/Captura%20de%20pantalla%202026-12-04%20171042.png)
+
+![Captura 5 de la app](capturas/Captura%20de%20pantalla%202026-12-04%20171051.png)
 
 ![Simulacro con el jurado](capturas/simulacro.png)
 
